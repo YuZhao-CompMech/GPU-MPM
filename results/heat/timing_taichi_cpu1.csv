@@ -1,0 +1,4 @@
+framework,target,threads,mode,particles,steps,ms_median,ms_min,ms_max
+taichi,cpu,1,launch,10000,460,0.84336,0.83666,0.84546
+taichi,cpu,1,launch,90000,83,5.92319,5.89962,5.97898
+taichi,cpu,1,launch,1000000,8,59.99116,59.81121,60.1959

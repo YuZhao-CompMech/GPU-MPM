@@ -1,0 +1,13 @@
+2026-12-22T22:34:57-05:00
+name, driver_version, memory.total [MiB], power.limit [W], ecc.mode.current
+NVIDIA H100, 580.95.05, 95830 MiB, 700.00 W, Enabled
+Model name:                              Intel(R) Xeon(R) Platinum 8470
+Core(s) per socket:                      52
+Socket(s):                               2
+CPU(s) scaling MHz:                      100%
+CPU max MHz:                             3800.0000
+CPU min MHz:                             800.0000
+L3 cache:                                210 MiB (2 instances)
+NUMA node(s):                            8
+cores: 24
+3.12.4 2.5.5 1.20.1

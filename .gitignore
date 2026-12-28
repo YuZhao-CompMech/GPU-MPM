@@ -1,0 +1,7 @@
+.cache/
+__pycache__/
+*.pyc
+*.so
+*.mod
+*.egg-info/
+results/solid/check_taichi_*.npz

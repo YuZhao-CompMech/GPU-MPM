@@ -1,0 +1,30 @@
+[Taichi] version 1.7.4, llvm 15.0.1, commit b4b956fd, win, python 3.10.10
+[Taichi] Starting on arch=x64
+Testing Arch.x64, 6 x 4 cells, FP64
+test_dense_oracle (__main__.ThermalTests) ... ok
+test_insulated_cosine_decay (__main__.ThermalTests) ... normalized amplitude error vs continuum 1.7967% ... ok
+test_insulated_hot_spot (__main__.ThermalTests) ... ok
+test_thermal_guard (__main__.ThermalTests) ... ok
+test_uniform_source (__main__.ThermalTests) ... ok
+test_uniform_temperature (__main__.ThermalTests) ... ok
+test_wall_and_interior_source (__main__.ThermalTests) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 3.056s
+
+OK
+[Taichi] Starting on arch=cuda
+Testing Arch.cuda, 6 x 4 cells, FP64
+test_dense_oracle (__main__.ThermalTests) ... ok
+test_insulated_cosine_decay (__main__.ThermalTests) ... normalized amplitude error vs continuum 1.7967% ... ok
+test_insulated_hot_spot (__main__.ThermalTests) ... ok
+test_thermal_guard (__main__.ThermalTests) ... ok
+test_uniform_source (__main__.ThermalTests) ... ok
+test_uniform_temperature (__main__.ThermalTests) ... ok
+test_wall_and_interior_source (__main__.ThermalTests) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 3.823s
+
+OK
+CPU vs CUDA, 1152 temperatures: max |difference| = 1.7053e-13 K

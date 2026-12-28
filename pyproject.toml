@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gpumpm"
+version = "0.3.0"
+description = "Validated explicit material point method for impact, plasticity and heat on NVIDIA Warp"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+dependencies = ["numpy", "warp-lang>=1.20"]
+
+[project.optional-dependencies]
+figures = ["matplotlib", "pillow"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

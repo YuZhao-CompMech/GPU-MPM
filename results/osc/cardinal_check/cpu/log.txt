@@ -1,0 +1,35 @@
+2026-12-25T23:05:53-05:00
+cf024c1
+Model name:                              Intel(R) Xeon(R) CPU Max 9470
+Core(s) per socket:                      52
+Socket(s):                               2
+cores 96
+GNU Fortran (GCC) 11.5.0 20240719 (Red Hat 11.5.0-5)
+Warp CUDA error 100: no CUDA-capable device is detected (in function init_cuda_driver, /builds/omniverse/warp/warp/native/cuda_util.cpp:333)
+.s...................s..s.....................
+----------------------------------------------------------------------
+Ran 46 tests in 34.433s
+
+OK (skipped=3)
+2026-12-25T23:06:36-05:00
+counterexample, OpenMP
+Warp CUDA error 100: no CUDA-capable device is detected (in function init_cuda_driver, /builds/omniverse/warp/warp/native/cuda_util.cpp:333)
+0 0 0.0 1.7763568394002505e-15
+1 0 0.0 1.7763568394002505e-15
+2 0 0.0 1.7763568394002505e-15
+Warp CUDA error 100: no CUDA-capable device is detected (in function init_cuda_driver, /builds/omniverse/warp/warp/native/cuda_util.cpp:333)
+cpu v2 fp64 lattice 96 1769472 5.0739 5.068 5.2806 0.0 0.0 0.0 0.0   5.2312 5.2806 5.0739 5.0682 5.0680
+cpu v2 fp32 lattice 96 1769472 5.6865 5.6757 5.822 0.0 0.0 0.0 0.0   5.8220 5.6865 5.6757 5.6875 5.6776
+Warp CUDA error 100: no CUDA-capable device is detected (in function init_cuda_driver, /builds/omniverse/warp/warp/native/cuda_util.cpp:333)
+cpu v2 fp64 lattice 96 14155776 30.3136 30.2974 30.7813 0.0 0.0 0.0 0.0   30.7813 30.3244 30.3136 30.3002 30.2974
+cpu v2 fp32 lattice 96 14155776 31.4396 29.3696 102.1332 0.0 0.0 0.0 0.0   29.6721 31.4396 102.1332 33.8934 29.3696
+2026-12-25T23:07:05-05:00
+Warp CUDA error 100: no CUDA-capable device is detected (in function init_cuda_driver, /builds/omniverse/warp/warp/native/cuda_util.cpp:333)
+fp64: 66.1 % of 1375592 particles yield in this step, 7.4 Newton iterations on average, 99 % need 16 or fewer
+fp32: 66.1 % of 1375592 particles yield in this step, 6.5 Newton iterations on average, 99 % need 15 or fewer
+plastic strain up to 1.30, 99.9 % of the particles have yielded before
+cpu fp64 jc 96 1375592 18.6916 18.559 18.8391 598.68 6.604e-05 30.8153 8 2682 20 18.5590 18.6916 18.8391 18.5698 18.7213
+cpu fp64 no_yield 96 1375592 8.2049 8.0337 8.4302 597.42 0.0   2682 20 8.2049 8.0337 8.4302 8.1144 8.2908
+cpu fp32 jc 96 1375592 14.8684 14.7735 15.0011 600.32 6.604e-05 26.894 8 2682 20 14.8684 15.0011 14.7800 14.9184 14.7735
+cpu fp32 no_yield 96 1375592 7.5201 7.3768 7.899 584.94 -4.145e-13   2682 20 7.4149 7.6134 7.5201 7.8990 7.3768
+2026-12-25T23:09:55-05:00

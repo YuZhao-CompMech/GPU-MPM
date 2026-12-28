@@ -1,0 +1,9 @@
+2026-12-25T01:38:08-05:00
+NVIDIA-SMI has failed because it couldn't communicate with the NVIDIA driver. Make sure that the latest NVIDIA driver is installed and running.
+
+Model name:                              Intel(R) Xeon(R) CPU Max 9470
+Core(s) per socket:                      52
+Socket(s):                               2
+NUMA node(s):                            8
+cores: 96
+job: partition cache, 96 CPUs, exclusive: OverSubscribe=NO

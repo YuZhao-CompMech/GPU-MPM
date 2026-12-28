@@ -1,0 +1,4 @@
+device,threads,particles,precision,order,ms_median,ms_min,ms_max
+cuda,1,65536,fp64,lattice,2.1575,1.9482,10.0213
+cuda,1,524288,fp64,lattice,11.7698,11.7624,13.1099
+cuda,1,1769472,fp64,lattice,40.159,39.8098,40.3709

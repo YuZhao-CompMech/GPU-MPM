@@ -1,0 +1,19 @@
+Ran 22 tests in 27.618s
+
+OK (skipped=1)
+1000000000 fp64 jc 48 ms 33.58 {'clear': 0.51, 'p2g': 5.7, 'mirror': 0.33, 'grid': 0.31, 'g2p': 26.79} busiest/mean 1.51 steps between sorts 46
+1000000000 fp64 jc 96 ms 18.40 {'clear': 0.5, 'p2g': 3.9, 'mirror': 0.27, 'grid': 0.25, 'g2p': 13.97} busiest/mean 1.95 steps between sorts 46
+1000000000 fp64 no_yield 48 ms 12.89 {'clear': 0.51, 'p2g': 5.66, 'mirror': 0.33, 'grid': 0.31, 'g2p': 6.41} busiest/mean 1.51 steps between sorts 46
+1000000000 fp64 no_yield 96 ms 8.49 {'clear': 0.48, 'p2g': 3.97, 'mirror': 0.3, 'grid': 0.24, 'g2p': 3.89} busiest/mean 1.95 steps between sorts 46
+1000000000 fp32 jc 48 ms 26.24 {'clear': 0.47, 'p2g': 5.4, 'mirror': 0.39, 'grid': 0.27, 'g2p': 19.72} busiest/mean 1.51 steps between sorts 46
+1000000000 fp32 jc 96 ms 17.86 {'clear': 0.89, 'p2g': 4.94, 'mirror': 0.64, 'grid': 0.3, 'g2p': 11.36} busiest/mean 1.95 steps between sorts 46
+1000000000 fp32 no_yield 48 ms 13.81 {'clear': 0.86, 'p2g': 5.47, 'mirror': 0.73, 'grid': 0.3, 'g2p': 6.75} busiest/mean 1.51 steps between sorts 46
+1000000000 fp32 no_yield 96 ms 10.67 {'clear': 0.81, 'p2g': 4.41, 'mirror': 0.64, 'grid': 0.3, 'g2p': 4.97} busiest/mean 1.95 steps between sorts 46
+4 fp64 jc 48 ms 33.39 {'clear': 0.59, 'p2g': 5.34, 'mirror': 0.35, 'grid': 0.33, 'g2p': 27.15} busiest/mean 1.12 steps between sorts 46
+4 fp64 jc 96 ms 19.60 {'clear': 0.57, 'p2g': 4.39, 'mirror': 0.26, 'grid': 0.21, 'g2p': 14.7} busiest/mean 1.27 steps between sorts 46
+4 fp64 no_yield 48 ms 13.10 {'clear': 0.55, 'p2g': 5.58, 'mirror': 0.34, 'grid': 0.35, 'g2p': 6.75} busiest/mean 1.12 steps between sorts 46
+4 fp64 no_yield 96 ms 8.84 {'clear': 0.69, 'p2g': 4.38, 'mirror': 0.3, 'grid': 0.28, 'g2p': 3.76} busiest/mean 1.27 steps between sorts 46
+4 fp32 jc 48 ms 28.70 {'clear': 0.95, 'p2g': 5.94, 'mirror': 0.76, 'grid': 0.3, 'g2p': 21.14} busiest/mean 1.12 steps between sorts 46
+4 fp32 jc 96 ms 20.22 {'clear': 0.91, 'p2g': 6.9, 'mirror': 0.65, 'grid': 0.3, 'g2p': 11.75} busiest/mean 1.27 steps between sorts 46
+4 fp32 no_yield 48 ms 12.48 {'clear': 0.76, 'p2g': 4.86, 'mirror': 0.41, 'grid': 0.31, 'g2p': 6.46} busiest/mean 1.12 steps between sorts 46
+4 fp32 no_yield 96 ms 14.77 {'clear': 0.87, 'p2g': 6.67, 'mirror': 0.65, 'grid': 0.29, 'g2p': 4.57} busiest/mean 1.27 steps between sorts 46

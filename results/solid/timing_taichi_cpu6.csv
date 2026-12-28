@@ -1,0 +1,4 @@
+device,threads,particles,precision,order,ms_median,ms_min,ms_max
+cpu,6,65536,fp64,lattice,8.2772,8.1799,8.4124
+cpu,6,524288,fp64,lattice,60.9672,58.5029,63.3803
+cpu,6,1769472,fp64,lattice,198.6723,193.9671,206.9074

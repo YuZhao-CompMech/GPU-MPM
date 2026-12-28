@@ -1,0 +1,7 @@
+fp64: 66.1 % of 1375592 particles yield in this step, 7.4 Newton iterations on average, 99 % need 16 or fewer
+fp32: 66.1 % of 1375592 particles yield in this step, 6.5 Newton iterations on average, 99 % need 15 or fewer
+plastic strain up to 1.30, 99.9 % of the particles have yielded before
+cuda fp64 jc 1 1375592 2.3557 2.3549 2.3579 9.41 6.604e-05 2.6455 2 2682 20 2.3556 2.3557 2.3549 2.3579 2.3574
+cuda fp64 no_yield 1 1375592 1.8199 1.8191 1.8205 2.03 1.388e-18   2682 20 1.8191 1.8199 1.8202 1.8194 1.8205
+cuda fp32 jc 1 1375592 1.1016 1.1015 1.102 2.17 6.604e-05 1.2931 2 2682 20 1.1016 1.1015 1.1017 1.1016 1.1020
+cuda fp32 no_yield 1 1375592 0.9428 0.9427 0.9431 2.91 -4.143e-13   2682 20 0.9431 0.9428 0.9428 0.9430 0.9427

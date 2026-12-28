@@ -1,0 +1,35 @@
+2026-12-25T23:08:30-05:00
+cf024c1
+Model name:                              Intel(R) Xeon(R) Platinum 8470
+Core(s) per socket:                      52
+Socket(s):                               2
+cores 8
+name, driver_version
+NVIDIA H100, 580.95.05
+......................s.......................
+----------------------------------------------------------------------
+Ran 46 tests in 39.598s
+
+OK (skipped=1)
+2026-12-25T23:09:15-05:00
+All results are within the accepted limits
+cuda v2 fp64 spread 1769472 1.2342 1.2339 1.2343 0.0076 0.9115 0.0108 0.3175 2.0 2.74 1.2339 1.2340 1.2342 1.2342 1.2343
+cuda v2 fp32 spread 1769472 0.4963 0.4962 0.4963 0.0064 0.3508 0.0092 0.1427 1.506 1.835 0.4963 0.4962 0.4962 0.4963 0.4963
+cuda v2 fp64 spread 14155776 9.6378 9.636 9.6382 0.0331 6.9838 0.0601 2.5724 14.791 18.31 9.6380 9.6378 9.6360 9.6382 9.6365
+cuda v2 fp32 spread 14155776 3.9558 3.955 3.956 0.0195 2.646 0.0363 1.2678 8.911 11.419 3.9558 3.9560 3.9558 3.9550 3.9559
+2026-12-25T23:10:26-05:00
+fp64: 66.1 % of 1375592 particles yield in this step, 7.4 Newton iterations on average, 99 % need 16 or fewer
+fp32: 66.1 % of 1375592 particles yield in this step, 6.5 Newton iterations on average, 99 % need 15 or fewer
+plastic strain up to 1.30, 99.9 % of the particles have yielded before
+cuda fp64 jc 1 1375592 2.3646 2.3639 2.3652 2.16 6.604e-05 2.6585 2 2682 20 2.3640 2.3652 2.3646 2.3647 2.3639
+cuda fp64 no_yield 1 1375592 1.8273 1.8268 1.8277 2.23 0.0   2682 20 1.8274 1.8273 1.8268 1.8270 1.8277
+cuda fp32 jc 1 1375592 0.9542 0.9534 0.9543 1.46 6.604e-05 1.1529 2 2682 20 0.9543 0.9542 0.9542 0.9534 0.9541
+cuda fp32 no_yield 1 1375592 0.8606 0.8604 0.8615 1.47 -4.14e-13   2682 20 0.8615 0.8605 0.8606 0.8604 0.8610
+fp64: 66.0 % of 11011584 particles yield in this step, 8.8 Newton iterations on average, 99 % need 17 or fewer
+fp32: 66.0 % of 11011584 particles yield in this step, 7.8 Newton iterations on average, 99 % need 16 or fewer
+plastic strain up to 1.31, 99.9 % of the particles have yielded before
+cuda fp64 jc 1 11011584 18.3408 18.3395 18.3446 103.04 3.299e-05 20.5971 2 5363 20 18.3446 18.3408 18.3413 18.3395 18.3406
+cuda fp64 no_yield 1 11011584 14.0165 14.0122 14.02 13.46 0.0   5363 20 14.0200 14.0168 14.0165 14.0122 14.0138
+cuda fp32 jc 1 11011584 7.2307 7.2299 7.2318 8.42 3.299e-05 8.8942 2 5363 20 7.2307 7.2318 7.2299 7.2315 7.2305
+cuda fp32 no_yield 1 11011584 6.6218 6.6214 6.6247 8.38 -7.955e-14   5363 20 6.6231 6.6214 6.6218 6.6247 6.6214
+2026-12-25T23:15:27-05:00

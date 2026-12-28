@@ -1,0 +1,9 @@
+2026-12-25T00:46:14-05:00
+name, driver_version
+NVIDIA H100, 580.95.05
+Model name:                              Intel(R) Xeon(R) Platinum 8470
+Core(s) per socket:                      52
+Socket(s):                               2
+NUMA node(s):                            8
+cores: 8
+job: partition debug, 8 CPUs, exclusive: OverSubscribe=NO

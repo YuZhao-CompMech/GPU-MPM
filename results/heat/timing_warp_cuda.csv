@@ -1,0 +1,7 @@
+framework,target,threads,mode,particles,steps,ms_median,ms_min,ms_max
+warp,cuda,1,launch,10000,1415,0.29991,0.23814,0.54686
+warp,cuda,1,graph,10000,5000,0.02735,0.02706,0.03055
+warp,cuda,1,launch,90000,1882,0.214,0.21265,0.28797
+warp,cuda,1,graph,90000,3717,0.13385,0.13357,0.13453
+warp,cuda,1,launch,1000000,379,1.36235,1.35944,1.36378
+warp,cuda,1,graph,1000000,368,1.35493,1.35312,1.35593

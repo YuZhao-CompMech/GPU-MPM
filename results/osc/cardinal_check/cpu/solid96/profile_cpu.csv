@@ -1,0 +1,3 @@
+device,version,precision,order,threads,particles,ms_median,ms_min,ms_max,clear,p2g,grid_velocity,g2p,sort_ms,first_sort_ms,ms_batches
+cpu,v2,fp64,lattice,96,14155776,30.3136,30.2974,30.7813,0.0,0.0,0.0,0.0,,,30.7813 30.3244 30.3136 30.3002 30.2974
+cpu,v2,fp32,lattice,96,14155776,31.4396,29.3696,102.1332,0.0,0.0,0.0,0.0,,,29.6721 31.4396 102.1332 33.8934 29.3696

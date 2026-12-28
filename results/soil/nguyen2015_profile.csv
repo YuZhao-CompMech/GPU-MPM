@@ -1,0 +1,21 @@
+# Final surface of an aluminium-rod column, h0 = 100 mm, d0 = 200 mm, on hard ground. Mean of the repeated experiments.
+# Read from the vector graphics of figure 12 in C. T. Nguyen, H. H. Bui, R. Fukagawa, J. Chem. Eng. Japan 48 (2015), doi:10.1252/jcej.14we358 (arXiv:1512.05180).
+x_mm,h_mm
+45.1,100.0
+112.3,74.9
+149.6,62.9
+175.0,55.2
+188.4,50.0
+199.6,46.8
+225.0,38.2
+249.6,32.3
+275.0,26.3
+299.6,21.8
+325.0,16.8
+349.6,13.2
+375.0,9.3
+399.6,6.7
+425.0,4.0
+449.6,2.5
+475.0,1.6
+499.6,0.3

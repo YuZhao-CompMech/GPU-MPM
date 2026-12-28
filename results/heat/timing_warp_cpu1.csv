@@ -1,0 +1,4 @@
+framework,target,threads,mode,particles,steps,ms_median,ms_min,ms_max
+warp,cpu,1,launch,10000,1102,0.45054,0.45005,0.45573
+warp,cpu,1,launch,90000,149,3.3549,3.34266,3.37884
+warp,cpu,1,launch,1000000,13,38.31739,38.22855,38.64968

@@ -1,0 +1,54 @@
+[
+ {
+  "precision": "fp64",
+  "cells": 100,
+  "particles": 7200,
+  "steps": 200,
+  "plateau_MPa": 736.5916519849221,
+  "plateau_theory": 738.8589352206868,
+  "limit_MPa": 355.1860986380211,
+  "limit_theory": 340.1666666666666,
+  "front": 3725.8017108673735,
+  "front_theory": 3818.213458921667,
+  "energy_kept": 0.9920872527152151
+ },
+ {
+  "precision": "fp64",
+  "cells": 200,
+  "particles": 14400,
+  "steps": 400,
+  "plateau_MPa": 739.1012722530792,
+  "plateau_theory": 738.8589352206868,
+  "limit_MPa": 352.2135064295868,
+  "limit_theory": 340.1666666666666,
+  "front": 3773.568399468237,
+  "front_theory": 3818.213458921667,
+  "energy_kept": 0.9957004853983633
+ },
+ {
+  "precision": "fp64",
+  "cells": 400,
+  "particles": 28800,
+  "steps": 800,
+  "plateau_MPa": 739.7077209418437,
+  "plateau_theory": 738.8589352206868,
+  "limit_MPa": 348.0854876266902,
+  "limit_theory": 340.1666666666666,
+  "front": 3797.4517437686695,
+  "front_theory": 3818.213458921667,
+  "energy_kept": 0.9976543930972761
+ },
+ {
+  "precision": "fp32",
+  "cells": 400,
+  "particles": 28800,
+  "steps": 800,
+  "plateau_MPa": 739.7079887075625,
+  "plateau_theory": 738.8589352206868,
+  "limit_MPa": 348.08423857820156,
+  "limit_theory": 340.1666666666666,
+  "front": 3797.4517437686695,
+  "front_theory": 3818.213458921667,
+  "energy_kept": 0.9976463156631914
+ }
+]

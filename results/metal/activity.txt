@@ -1,0 +1,20 @@
+fp64: 66.1 % of 1375592 particles yield in this step, 7.4 Newton iterations on average, 99 % need 16 or fewer
+fp32: 66.1 % of 1375592 particles yield in this step, 6.5 Newton iterations on average, 99 % need 15 or fewer
+plastic strain up to 1.30, 99.9 % of the particles have yielded before
+The times below are from an earlier version and way of timing. See profile.csv for the published ones.
+cuda fp64 jc 1 1375592 108.9894 107.7391 111.0098 20.07 6.95e-05
+cuda fp64 no_yield 1 1375592 54.0658 53.9049 54.1043 20.16 0.0
+cuda fp32 jc 1 1375592 14.3998 14.3663 14.8819 13.96 6.95e-05
+cuda fp32 no_yield 1 1375592 13.989 13.9272 14.4022 13.61 0.0
+cpu fp64 jc 1 1375592 918.6718 916.194 919.4809 142.39 6.61e-05
+cpu fp64 jc 6 1375592 219.5958 209.5873 221.2386 300.44 6.61e-05
+cpu fp64 jc 12 1375592 149.4542 147.1498 152.7274 319.06 6.61e-05
+cpu fp64 no_yield 1 1375592 446.7806 446.3939 448.9593 142.66 0.0
+cpu fp64 no_yield 6 1375592 93.7116 91.4797 97.135 298.46 0.0
+cpu fp64 no_yield 12 1375592 77.8322 77.3648 79.2065 324.81 0.0
+cpu fp32 jc 1 1375592 606.364 603.6218 607.5748 87.43 6.61e-05
+cpu fp32 jc 6 1375592 139.6223 137.5421 149.9915 257.65 6.61e-05
+cpu fp32 jc 12 1375592 107.6874 104.7617 141.2974 303.15 6.61e-05
+cpu fp32 no_yield 1 1375592 392.0738 390.9964 396.7604 88.38 0.0
+cpu fp32 no_yield 6 1375592 78.7852 77.6814 87.2517 268.03 0.0
+cpu fp32 no_yield 12 1375592 67.805 67.611 69.0797 291.81 0.0
