@@ -7,7 +7,7 @@ name = "gpumpm"
 version = "0.3.0"
 description = "Validated explicit material point method for impact, plasticity and heat on NVIDIA Warp"
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 license = "Apache-2.0"
 license-files = ["LICENSE"]
 dependencies = ["numpy", "warp-lang>=1.20"]

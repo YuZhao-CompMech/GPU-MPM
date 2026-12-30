@@ -1,5 +1,7 @@
 # GPU-MPM
 
+[![tests](https://github.com/YuZhao-CompMech/GPU-MPM/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/YuZhao-CompMech/GPU-MPM/actions/workflows/tests.yml)
+
 An explicit material point method (MPM) solver for impact on metals: stress waves, Johnson-Cook
 plasticity, plastic heating and heat conduction, written in Python with
 [NVIDIA Warp](https://github.com/NVIDIA/warp). It runs on CUDA GPUs and on the CPU.
@@ -23,6 +25,7 @@ measured against a kept baseline.
   surface height has a root-mean-square error of 1.65 mm, 1.65 % of the column height, against the experiment. Friction on the bed
   and zero dilation are assumptions, no parameter was fitted. The run-out is 5 % too long for this column and 6 to 8 % too short for taller ones.
 - **Tests:** 68 physics and consistency tests. 65 run without a GPU, and most solver checks repeat on CUDA. Two need CUDA and one the OpenMP library.
+  GitHub Actions runs them on Linux without a GPU after every push.
 
 ## Method
 
@@ -254,7 +257,7 @@ python benchmarks/cross_check.py results/solid
 
 ## Use
 
-Python 3.10 or newer. A CUDA GPU is optional: tests and examples fall back to the CPU, and the benchmark scripts take
+Python 3.11 or newer. A CUDA GPU is optional: tests and examples fall back to the CPU, and the benchmark scripts take
 `--device cpu` or `--devices cpu`. Tested with Warp 1.20.1 on Windows 11
 (Python 3.14) and Red Hat Enterprise Linux 9 (Python 3.12). On CPUs with many cores, first build the
 OpenMP runner. Without it Python threads do the same work with more overhead:
